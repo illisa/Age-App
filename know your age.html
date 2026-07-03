@@ -1,0 +1,19 @@
+<html>
+    <link rel="stylesheet" href="sheet.css">
+    <body background="back.png">
+        
+        <input type="number" id="wert" placeholder="ENTER YOUR BIRTH YEAR"><br><br><br>
+        <button onclick="a()">MY AGE</button>
+        <br><br><br>
+
+        <div><p id="output"></p></div>
+        <script> 
+            function a(){
+                var a =document.getElementById("wert").value;
+                var b =2024;
+                var c =b-a;
+                document.getElementById("output").innerHTML = c;
+            }
+        </script>
+    </body>
+</html>
